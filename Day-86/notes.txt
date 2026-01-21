@@ -1,0 +1,11 @@
+-> Program server to response to users
+
+npm init -y
+npm i express
+
+node server.js
+
+npx nodemon server.js
+
+
+-> Deploy server
